@@ -1,0 +1,37 @@
+.education-section {
+  padding: 4rem 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+.education-grid {
+  display: grid;
+  gap: 20px;
+}
+
+.education-card {
+  background: #f9f9f9;
+  padding: 1.5rem;
+  border-left: 5px solid #333;
+  border-radius: 4px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.education-card h3 {
+  margin: 0 0 0.5rem 0;
+  color: #222;
+}
+
+.period {
+  display: block;
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 0.5rem;
+  font-style: italic;
+}
